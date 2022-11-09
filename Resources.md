@@ -1,0 +1,1 @@
+list of resources helpful to understand the logic behind
